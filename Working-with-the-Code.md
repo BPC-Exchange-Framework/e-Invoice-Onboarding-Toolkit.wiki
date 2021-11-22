@@ -1,8 +1,8 @@
 Here's what you need to do to get started.
 
-* Install Python. Use a minimum of Python 3.6.
+## Install Python. Use a minimum of Python 3.6.
   
-* Create a Python viritual environment.  
+## Create a Python viritual environment.  
   
   The benefits of creating and running the code in a Python virtual software development environment can't be overstated.
   
@@ -41,7 +41,7 @@ Here's what you need to do to get started.
 
   ```deactivate```
 
-* Get the code:
+## Get the code
   
   Viewers of this page are presumed to be able to access github.
   
