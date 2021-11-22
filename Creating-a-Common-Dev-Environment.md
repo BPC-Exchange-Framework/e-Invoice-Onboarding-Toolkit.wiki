@@ -6,11 +6,11 @@ To that end, we require an agreed upon set of tools and practices to enable repe
 
 ### Cheat Sheet
 
-| The What | The What of the What |
-| --- | --- |
-| Programming Language | Python 3.6 or above. |
-| Computer | Supports runnng Python 3.6 or above. |
-| OS  | Mac, Windows, or Windows w/WSL2. |
+| The What                 | The What of the What                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Programming Language     | Python 3.6 or above.                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| Computer                 | Supports runnng Python 3.6 or above.                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| OS                       | Mac, Windows, or Windows w/WSL2.                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | Documents and resources. | GitHub and [BPC-Technical-Workgroup-Folder - Google Drive](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F15aJogTieUuqukjDHm5AVQVVm-PVukPs9&data=04%7C01%7C%7C0ce76ff21ff048af0c2b08d8ef9790ff%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C637522781535891404%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=l1%2BAoHrIHr8przKXkn6pSCQTGnGXKMcOjQnzY0jpqws%3D&reserved=0) |
 
 ## Programming Languages
