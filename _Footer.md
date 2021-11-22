@@ -1,0 +1,2 @@
+### No Representations or Warranties
+This software is free and Open Source offered under an MIT license.  The developers of the software make no representations or warranties as to the software or its fitness for a particular purpose.  This code is meant for educational and research purposes only.  The code is offered "as-is" and is not intended to be used in a production environment. It is intended for developers of software related to the 4-corners Model to use as a stepping-off point for further development efforts.  
