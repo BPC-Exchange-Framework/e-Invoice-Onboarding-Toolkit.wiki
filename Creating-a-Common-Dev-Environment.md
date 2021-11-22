@@ -25,11 +25,11 @@ All effort will be made to remain within the [Python Standard Library](https://d
 
 ***Select a minimum version of Python 3.6. This will include newer features such as f-string.***
 
-## Computer Spec:
+## Computer Spec
 
 * You will need a computer which is able to download and run Python 3.6.
 
-## Operating System:
+## Operating System
 
 * Mac
 * Windows
@@ -38,7 +38,7 @@ All effort will be made to remain within the [Python Standard Library](https://d
 
 ### Additional Configuration and Environment Considerations
 
-Consideration and implemenation of additonal Python enabling technology includes:
+Consideration and implementation of additional Python enabling technology includes:
 
 #### Frameworks:
 
@@ -58,11 +58,11 @@ Running on a cloud service such as:
 * Microsoft Azure
 * RedHat OpenShift
 
-Local testing of Docker containerization may be done on a desktop, however a contianer running on cloud implementation is the natural endpoint for a contaner deployment.
+Local testing of Docker containerization may be done on a desktop, however a contianer running on cloud implementation is the natural endpoint for a container deployment.
 
 Additional infrastructure components may be implemented for test or prototyping utilizing a cloud service.
 
-The decison of provider and implementation of a cloud service is entirely the responsibility of the implementer of the code. Code artifacts included here which implment cloud services are examples for research and educational purposes only.
+The choice of provider and implementation of a cloud service is entirely the responsibility of the implementer of the code. Code artifacts included here which implement cloud services are examples for research and educational purposes only.
 
 ### Python Programming Methodologies, Standards, and Tools:
 
@@ -88,7 +88,7 @@ Development methodologies
 
 There's no shortage of reference materials in print and on the Internet about Python development. The list below contains some of the titles the developers consider the most helpful and authoritative regardless of level of expertise with Python. (Titles and author only, no affiliate links.)
 
-* The Hitchiker's Guide to Python
+* The Hitchhiker's Guide to Python
 * Serious Python
 * Domain Driven Design Distilled
 * Domain Driven Design: Tackling Complexity in the Heart of Software
