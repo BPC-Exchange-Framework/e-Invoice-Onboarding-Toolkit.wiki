@@ -1,5 +1,3 @@
-# Working With the Code
-
 Here's what you need to do to get started.
 
 * Install Python. Use a minimum of Python 3.6.
