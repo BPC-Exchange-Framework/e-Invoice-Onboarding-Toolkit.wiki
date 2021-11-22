@@ -15,7 +15,13 @@ Implementation of the software assumes less knowledge about Python than about th
 
 * [Creating a Dev Environment](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Creating-a-Common-Dev-Environment)
 * [Working with the Code](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Working-with-the-Code)
-* [Google Colab Jupyter Notebook Sandboxes](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Google-Colab-Pages)
 * [The main components](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/The-Main-Components)
+  * [The urn and hashing](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/The-urn-and-hashing)
+  * [The SML naptr dns lookup](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/The-SML-naptr-dns-lookup)
+  * [The SMP REST API query](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/The-SMP-REST-API-query)
+  * [logging](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/logging)
+  * [Test cases](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Test-cases)
+* [Google Colab Jupyter Notebook Sandboxes](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Google-Colab-Pages)
+
 
 
