@@ -1,6 +1,6 @@
 ### The Package Structure  
   
-  __in progress__
+  _in progress_
 
 ```
 e-Invoice-Onboarding-Toolkit
