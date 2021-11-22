@@ -13,6 +13,7 @@ The software included with the project assumes a baseline understanding of the M
 #### Python     
 A baseline knowledge of Python and programming are implicit in coming to [github.com](github.com) to pull code down to review and implement.   This wiki and subsequent documentation are intended to further elucidate how the software in the Toolkit are designed to implement the Model.  
 
+* [Project Roadmap](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Project-Roadmap)
 * [Creating a Dev Environment](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Creating-a-Common-Dev-Environment)
 * [Working with the Code](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Working-with-the-Code)
 * [The Python Modules](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/The-Main-Components)
@@ -21,6 +22,9 @@ A baseline knowledge of Python and programming are implicit in coming to [github
   * [The SMP REST API query](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/The-SMP-REST-API-query)
   * [Logging and other](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/logging)
   * [Test cases](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Test-cases)
+* [Enabling Infrastructure](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Enabling-Infrastructure)
+* [SML Service](https://github.com/BPC-OpenSourceTools/sml-service-r53)
+* [SMP Service](https://github.com/BPC-OpenSourceTools/smp-service)
 * [Google Colab Jupyter Notebook Sandboxes](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Google-Colab-Pages)
 
 
