@@ -11,7 +11,7 @@ See the the [Business Payments Coalition](https://businesspaymentscoalition.org/
 The software included with the project assumes a baseline understanding of the Model.  
 
 #### Python     
-A baseline knowledge of Python and programming are implicit in coming to [github.com](github.com) to pull code down to review and implement.   This wiki and subsequent documentation are intended to further elucidate how the software in the Toolkit are designed to implement the Model.  
+A baseline knowledge of Python and programming are implicit in coming to [github.com](github.com) to pull code down to review and implement.   This wiki and additional documentation are intended to further outline how the software in the Toolkit is designed to implement the Model.  
 
 * [Project Roadmap](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Project-Roadmap)
 * [Creating a Dev Environment](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Creating-a-Common-Dev-Environment)
