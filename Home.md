@@ -17,6 +17,9 @@ A baseline knowledge of Python and programming are implicit in coming to [github
 * [Creating a Dev Environment](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Creating-a-Common-Dev-Environment)
 * [Working with the Code](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Working-with-the-Code)
 * [Integrating/Working with the components.](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Integrating)
+  * |[Module Level](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Modules)|
+  * |[Start-to-finish](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/Start-to-finish)|
+  * |[Test cases](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Test_cases)|
   * [Google Colab Jupyter Notebook Sandboxes](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Google-Colab-Pages)
 * [Enabling Infrastructure](https://github.com/BPC-OpenSourceTools/e-Invoice-Onboarding-Toolkit/wiki/Enabling-Infrastructure)
 * [SML Service](https://github.com/BPC-OpenSourceTools/sml-service-r53)
